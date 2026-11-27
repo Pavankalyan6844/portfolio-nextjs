@@ -1,4 +1,3 @@
-import { span } from "framer-motion/client";
 import { useEffect, useState } from "react";
 
 interface TypingTextProps{
@@ -72,7 +71,7 @@ export default function TypingText({
     return (
         <span>
             {text}
-            <span className=" ml-1 inline-block h-7 w-px animate-pulse bg-blue-400 align-middle" />
+            <span className="ml-1 inline-block h-6 w-px animate-pulse bg-blue-400 align-middle sm:h-7" />
         </span>
     )
 }

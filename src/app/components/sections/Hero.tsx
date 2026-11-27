@@ -23,7 +23,7 @@ export default function Hero(){
   return (
     <section
       id="home"
-      className="relative flex min-h-screen items-center overflow-hidden bg-[#030712] pt-24"
+     className="relative flex min-h-0 w-full items-center overflow-hidden bg-[#030712] pt-24 pb-12 lg:min-h-screen lg:pb-0"
     >
       {/* Background */}
       <div className="pointer-events-none absolute inset-0">
@@ -70,8 +70,8 @@ export default function Hero(){
       </div>
 
       <Container>
-        <div className="relative z-10 grid items-center gap-16 py-20 lg:grid-cols-[1.15fr_0.85fr]">
-          
+        <div className="relative z-10 grid w-full items-center gap-10 py-10 sm:gap-12 sm:py-16 lg:grid-cols-[1.15fr_0.85fr] lg:gap-16 lg:py-20">
+                
           {/* Left Content */}
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -104,7 +104,7 @@ export default function Hero(){
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.35, duration: 0.6 }}
-              className="mt-7 max-w-3xl text-2xl font-semibold leading-tight text-slate-200 sm:text-3xl md:text-4xl"
+              className="mt-6 max-w-2xl text-2xl font-semibold leading-tight text-slate-200 sm:text-3xl md:text-3xl lg:mt-7 lg:max-w-3xl lg:text-4xl"
             >
               <span className=" bg-gradient-to-r from-blue-400 to-violet-500 bg-clip-text text-transparent">
                 <TypingText
@@ -138,10 +138,8 @@ export default function Hero(){
 
               <Button variant="outline">
                          <a
-  href="/resume/pavankalyan_cv.pdf"
-  target="_blank"
-  rel="noopener noreferrer"
-  className="..."
+  href="/resume/Pavankalyan.pdf"
+  download="Pavankalyan.pdf"
 >
  Download Resume  
 </a>

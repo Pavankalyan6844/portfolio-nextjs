@@ -71,15 +71,11 @@ export default function Navbar() {
 
             <NavLinks />
 
-            <Button className="hidden md:flex">
-              <a
-  href="/resume/pavankalyan_cv.pdf"
-  target="_blank"
-  rel="noopener noreferrer"
-  className="..."
->
-  Resume  
-</a>
+            <Button className="hidden lg:inline-flex items-center justify-center rounded-full bg-gradient-to-r from-blue-500 to-violet-600 px-6 py-3 font-medium text-white transition-all duration-300 hover:scale-105 hover:shadow-lg">
+              <a   href="/resume/Pavankalyan.pdf"
+  download="Pavankalyan.pdf">
+                Resume
+              </a>
             </Button>
 
             <button
@@ -91,7 +87,7 @@ export default function Navbar() {
                 : "Open navigation menu"
               }
               aria-expanded={isMobileMenuOpen}
-              className=" relative flex h-10 w-10 items-center justify-center rounded-full border border-white/10 text-slate-300 transition-colors hover:bg-white/10 hover:text-white md:hidden"
+              className=" relative flex h-10 w-10 items-center justify-center rounded-full border border-white/10 text-slate-300 transition-colors hover:bg-white/10 hover:text-white lg:hidden"
             >
               <AnimatePresence mode="wait" initial={false}>
               {

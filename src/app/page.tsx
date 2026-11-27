@@ -13,7 +13,7 @@ export default function Home() {
   return (
     <>
       
-      <main className="bg-[#030712]">
+    <main className="min-h-screen w-full overflow-x-clip bg-[#030712]">
         <Navbar />
 
         <Hero />

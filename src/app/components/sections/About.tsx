@@ -26,7 +26,7 @@ export default function About() {
 
 <section
       id="about"
-      className="relative overflow-hidden border-t border-white/5 py-28 md:py-36"
+      className="relative w-full overflow-hidden border-t border-white/5 py-16 sm:py-24 md:py-36"
     >
       <Container>
         <div className="grid gap-14 lg:grid-cols-[0.8fr_1.2fr] lg:items-start">
@@ -68,7 +68,7 @@ export default function About() {
               {highlights.map((item) => (
                 <div
                   key={item.label}
-                  className="rounded-2xl border border-white/10 bg-white/[0.03] p-5 transition-all duration-300 hover:-translate-y-1 hover:border-blue-400/30 hover:bg-white/[0.05]"
+                  className="rounded-2xl border border-white/10 bg-white/[0.03] p-4 sm:p-5 transition-all duration-300 hover:-translate-y-1 hover:border-blue-400/30 hover:bg-white/[0.05]"
                 >
                   <p className="font-mono text-lg font-semibold text-white">
                     {item.value}

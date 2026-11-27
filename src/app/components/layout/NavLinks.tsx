@@ -2,7 +2,6 @@
 import Link from "next/link";
 import { NAV_LINKS } from "@/app/constants/navigations";
 import useActiveSection from "@/app/hooks/useActiveSection";
-import { li } from "framer-motion/client";
 import {cn} from "@/app/lib/Utils"
 interface NavLinksProps {
   onNavigate?: () => void;
@@ -14,7 +13,7 @@ export default function NavLinks({
   const activeSection = useActiveSection();
 
   return (
-    <ul className="hidden items-center gap-1 md:flex">
+    <ul className="hidden items-center gap-1 lg:flex ">
       {NAV_LINKS.map((item) => {
         const sectionId = item.href.replace("#", "");
         const isActive = activeSection === sectionId;
